@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chithira | Portfolio</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #141e30, #243b55);
+    color: aliceblue;
+}
+nav {
+    display: flex;
+    justify-content: center;  
+    align-items: center;
+    background: rgba(0,0,0,0.7);
+    padding: 15px 0;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000; /* NEW: Ensures nav stays on top */
+}
+
+nav h2 {
+    position: absolute;  
+    left: 30px;
+    margin: 0;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;        
+    gap: 40px;            
+    margin: 0;
+    padding: 0;
+}
+
+nav ul li {
+    display: inline;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: aliceblue;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #00f7ff;
+}
+
+#home {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding-top: 60px;
+    text-align: center;
+}
+#home h1 span {
+    color: #00f7ff;
+}
+
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 25px;
+    background: #00f7ff;
+    cursor: pointer;
+    margin-top: 20px;
+    font-weight: bold;
+    transition: 0.3s;
+    color: #141e30; /* NEW: Better button text contrast */
+}
+
+button:hover {
+    transform: scale(1.1);
+}
+
+section {
+    padding: 100px 50px;
+    text-align: center;
+    display: flex;                  /* FIXED: Flexbox for centering */
+    flex-direction: column;         /* FIXED: Vertical stack */
+    justify-content: center;        /* FIXED: Vertical center */
+    min-height: 60vh;               /* FIXED: Space for centering */
+    scroll-margin-top: 70px;        /* NEW: Smooth scroll offset for fixed nav */
+}
+
+section h2 {
+    margin-bottom: 20px;            /* NEW: Breathing room */
+}
+
+section p {
+    max-width: 800px;               /* NEW: Readable line length */
+    margin: 0 auto;
+    line-height: 1.6;               /* NEW: Better readability */
+}
+
+.skills-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.skill {
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 10px;
+    width: 150px;
+    transition: 0.3s;
+}
+
+.skill:hover {
+    transform: translateY(-10px);
+    background: rgba(0,247,255,0.2);
+}
+
+#projects p {
+    margin: 10px 0;
+    max-width: 800px;               /* NEW: Matches other sections */
+    margin: 20px auto;              /* NEW: Auto margins for center */
+}
+
+#contact p {
+    line-height: 1.8;
+    max-width: 600px;               /* NEW: Compact contact info */
+    margin: 0 auto 20px;
+}
+
+/* NEW: Mobile responsiveness */
+@media (max-width: 768px) {
+    nav ul { gap: 20px; font-size: 14px; }
+    nav h2 { left: 20px; font-size: 18px; }
+    section { padding: 80px 20px; min-height: 50vh; }
+    .skills-container { flex-direction: column; align-items: center; gap: 20px; }
+    .skill { width: 200px; }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2>Chithira</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<div id="home">
+    <h1>Hello, I'm <span>Chithira</span></h1>
+    <h3>Software Developer</h3>
+    <button>View My Work</button>
+</div>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Hi, I’m Chithira R. I have a strong interest in software development and data analytics.I enjoy turning ideas into practical solutions through coding.
+        I have experience in Python, Java, HTML, CSS, Flutter, and Machine Learning.My goal is to build a successful career in a reputed MNC where I can grow and contribute my technical skills.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <div class="skills-container">
+        <div class="skill">Python</div>
+        <div class="skill">Java</div>
+        <div class="skill">HTML</div>
+        <div class="skill">CSS</div>
+        <div class="skill">Machine Learning</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <p>Phish Catcher – ML Based Phishing Detection</p>
+    <p>
+        Python Data Analytics Project
+        The Amazon Sales Prediction Project is a data analytics and machine learning project aimed at forecasting future sales based on historical Amazon sales data. The main objective of this project is to analyze past sales trends, customer purchasing behavior, product performance, and seasonal patterns to accurately predict upcoming sales revenue.
+       This project involves data preprocessing, exploratory data analysis (EDA), feature engineering, model building, and evaluation. Various machine learning algorithms such as Linear Regression, Decision Tree, Random Forest, and Support Vector Machine (SVM) are used to build predictive models. The dataset may include features like product category, price, discount percentage, region, order date, quantity sold, and profit.
+     Using Python libraries such as:
+
+Pandas – for data manipulation
+
+NumPy – for numerical operations
+
+Matplotlib & Seaborn – for data visualization
+
+Scikit-learn – for machine learning models
+    </p>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: rchithira2127@gmail.com</p>
+    <p>Mobile: 9345885239</p>
+</section>
+
+</body>
+</html>
